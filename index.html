@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ Miner · 客服聊天记录本地挖 FAQ 知识库</title>
+<style>
+body{max-width:780px;margin:48px auto;padding:0 24px;font:16px/1.8 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#1f2328}
+h1{font-size:28px;margin-bottom:8px}
+h2{font-size:20px;margin-top:32px;border-bottom:1px solid #d0d7de;padding-bottom:6px}
+a{color:#0969da}
+code,pre{background:#f6f8fa;border-radius:4px}
+code{padding:2px 5px}
+pre{padding:12px 16px;overflow-x:auto;font-size:14px}
+li{margin:6px 0}
+.lead{color:#57606a;font-size:17px}
+.buy{display:inline-block;background:#0969da;color:#fff;padding:10px 20px;border-radius:6px;text-decoration:none;font-weight:600;margin:10px 0}
+.buy:hover{background:#0757ab}
+.note{background:#ddf4ff;border-left:4px solid #0969da;padding:10px 14px;margin:18px 0}
+.foot{color:#57606a;font-size:13px;margin-top:40px;border-top:1px solid #d0d7de;padding-top:14px}
+</style>
+</head>
+<body>
+<h1>FAQ Miner · 本地挖 FAQ 知识库</h1>
+<p class="lead">把客服聊天、工单、产品说明直接挖成 FAQ 知识库，一条客户对话都不用上传到任何网站。</p>
+
+<div class="note">纯本地单文件运行 · 零依赖 · 零账号 · 不联网 · 不上传</div>
+
+<ul>
+  <li>自动识别问句并配对答案，相同问题合并、统计出现次数，一眼看出客户最常问什么</li>
+  <li>自动分成 5 类：价格付款 / 发货交付 / 售后支持 / 账号登录 / 功能使用</li>
+  <li>导出 CSV（Excel 直开）+ Markdown 知识库 + JSON，支持 <code>.txt</code> / <code>.md</code> / <code>.csv</code> 输入</li>
+  <li>免费版每次最多 20 条；<strong>¥19 买断</strong>解锁无限条、批量文件夹与自定义分类词，一次激活永久有效</li>
+</ul>
+
+<h2>免费试用</h2>
+<pre>python faq_miner.py mine --in 客服记录.md --out dist</pre>
+<p>输出在 <code>dist/</code> 目录：<code>faq.csv</code>、<code>faq.md</code>、<code>faq.json</code>。</p>
+
+<h2>Pro 激活与用法</h2>
+<pre>python faq_miner.py verify --code 你的授权码
+python faq_miner.py mine --in 客服记录.md --out dist --code 你的授权码</pre>
+<p>付款后爱发电自动发送一码一单的 Pro 授权码，长期有效。</p>
+
+<p><a class="buy" href="https://afdian.com/a/local-ai-tools?plan_id=1e6040a6018211f2b3c4525400c8052f">¥19 买断 · 微信 / 支付宝（爱发电自动发码）</a></p>
+
+<h2>适合谁</h2>
+<ul>
+  <li>电商 / 独立站客服：把重复回答整理成 FAQ 与帮助中心</li>
+  <li>社群运营 / 私域：把群聊高频问题沉淀成标准话术</li>
+  <li>小团队 / 个人开发者：把工单与用户反馈整理成产品文档</li>
+</ul>
+
+<h2>隐私</h2>
+<p>所有解析、分类、导出都在你自己的电脑上完成，不调用任何在线接口，不写入任何云端。授权码校验也在本地完成。</p>
+
+<p class="foot">FAQ Miner · 本地工具系列 · 购买支持：爱发电（微信 / 支付宝）</p>
+</body>
+</html>
